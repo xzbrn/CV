@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dwi Sukma Andriansyah, CV</title>
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700,900" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+*{box-sizing:border-box;outline:none}
+body{margin:0;background:#0e1442;font-family:Montserrat,sans-serif;color:#fff}
+a{text-decoration:none;color:#fff}
+ul{list-style:none;padding:0;margin:0}
+h3{color:#ffb300;margin:10px 0;text-transform:lowercase;font-size:1.25em}
+.resume{width:960px;max-width:96vw;background:#1a237e;margin:20px auto;box-shadow:10px 10px #0008;display:flex}
+.base{width:30%;padding:30px 15px;background:#283593}
+.func{width:70%;padding:30px}
+.profile{background:#ffb300;padding:30px 15px 40px;margin:-30px -15px 45px;position:relative;z-index:2;text-align:center}
+.profile::after{content:"";position:absolute;background:#303f9f;width:100%;height:30px;bottom:-15px;left:0;transform:skewY(-5deg);z-index:-1}
+.fa-rocket{font-size:100px;color:#283593}
+.name{margin:10px 0 0;font-size:1.6em;text-transform:lowercase;color:#1a237e}
+.job{margin:10px 0 0;font-size:1.2em;text-transform:lowercase;color:#283593}
+.about{line-height:1.6}
+.contact div{line-height:24px;word-break:break-all}
+.contact i{color:#ffb300;width:20px;text-align:center;margin-right:12px}
+.contact a:hover,.contact a:hover i{color:#fdd835}
+.follow .box{text-align:center}
+.follow .box a{display:inline-block}
+.follow .box i{font-size:28px;background:#ffb300;width:56px;height:56px;border-radius:50%;line-height:56px;color:#283593;margin:0 8px 10px;transition:.3s}
+.follow .box a:hover i{background:#fdd835;transform:rotate(45deg) scale(.85)}
+.func>div{background:#283593;padding:15px;margin-bottom:15px;transition:.4s}
+.func:hover>div:not(:hover){opacity:.55}
+.func h3{margin-top:0}
+.func h3 i{color:#283593;background:#ffb300;width:42px;height:42px;font-size:20px;line-height:42px;border-radius:50%;text-align:center;vertical-align:middle;margin-right:8px}
+.row{display:flex;gap:15px;background:transparent!important;padding:0!important}
+.row>div{flex:1;background:#283593;padding:15px}
+.work small,.edu small{display:block;opacity:.7}
+.work li,.edu li{position:relative;margin-left:15px;padding:0 0 15px 25px}
+.work li::before,.edu li::before{content:"";position:absolute;width:7px;height:7px;border:3px solid #fff;background:#ffb300;border-radius:50%;left:3px;z-index:1}
+.work li::after,.edu li::after{content:"";position:absolute;width:3px;height:100%;background:#fff;left:5px;top:0}
+.work li:hover span,.edu li:hover span{color:#fdd835}
+.skill-list{display:flex;flex-wrap:wrap;gap:10px}
+.skill-list li{border:1px solid #ffb300;color:#fff;padding:8px 14px;border-radius:20px}
+.skill-list li:hover{background:#ffb300;color:#283593}
+.interests-items{display:flex;justify-content:space-between;text-align:center;padding-bottom:10px}
+.interests-items div{width:100px}
+.interests-items i{font-size:45px;color:#ffb300;transition:.3s;display:block;margin-bottom:8px}
+.interests-items div:hover i{transform:scale(1.2)}
+.interests-items div:hover span{color:#fdd835}
+@media(max-width:760px){
+.resume{flex-direction:column}
+.base,.func{width:100%}
+.row{flex-direction:column}
+.interests-items{flex-wrap:wrap;gap:15px}
+}
+</style>
+</head>
+<body>
+<div class="resume">
+  <div class="base">
+    <div class="profile">
+      <i class="fas fa-rocket"></i>
+      <h1 class="name">Dwi Sukma Andriansyah</h1>
+      <h2 class="job">Creator of DompetBos</h2>
+    </div>
+    <div class="about">
+      <h3>About Me</h3>
+      Halo, aku Dwi. Suka ngoprek teknologi dan bikin hal yang tadinya ribet jadi simpel. Lagi bangun DompetBos, bot Telegram buat catat keuangan dibantu AI, biar ngatur duit gak perlu ribet lagi. Prinsipku satu: kalau bisa diotomatisin, kenapa manual?
+    </div>
+    <div class="contact">
+      <h3>Contact Me</h3>
+      <div><a href="#"><i class="fas fa-map-marker-alt"></i><span>Batam, Indonesia</span></a></div>
+      <div><a href="https://xzbrn.github.io/DompetBos/"><i class="fas fa-home"></i><span>DompetBos</span></a></div>
+      <div><a href="https://wa.me/6281263075688" target="_blank"><i class="fab fa-whatsapp"></i><span>+62 812-6307-5688</span></a></div>
+      <div><a href="mailto:xndrisukma@gmail.com"><i class="fas fa-envelope"></i><span>xndrisukma@gmail.com</span></a></div>
+    </div>
+    <div class="follow">
+      <h3>Follow Me</h3>
+      <div class="box">
+        <a href="https://instagram.com/xzbrn" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/xzbrn" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://t.me/rekap_uang_bulanan_bot" target="_blank"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="func">
+    <div class="row">
+      <div class="work">
+        <h3><i class="fa fa-briefcase"></i>Experience</h3>
+        <ul>
+          <li><span>Creator, DompetBos</span><small>Bot Telegram pencatat keuangan + AI</small><small>2026 - Now</small></li>
+          <li><span>Freelance Fotografer / Design Grafis</span><small>2017 - Now</small></li>
+          <li><span>Stok Keeper Gudang Sparepart Mobil</span><small>2020 - 2026</small></li>
+        </ul>
+      </div>
+      <div class="edu">
+        <h3><i class="fa fa-graduation-cap"></i>Education</h3>
+        <ul>
+          <li><span>SMK Swasta Sinar Husni Helvetia Medan</span><small>Multimedia</small><small>2017 - 2020</small></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skills-ai">
+      <h3><i class="fas fa-robot"></i>AI &amp; Automation</h3>
+      <ul class="skill-list">
+        <li>Prompting</li>
+        <li>AI Integration</li>
+        <li>Telegram Bot</li>
+        <li>Automation</li>
+      </ul>
+    </div>
+
+    <div class="skills-soft">
+      <h3><i class="fas fa-bezier-curve"></i>Software Skills</h3>
+      <ul class="skill-list">
+        <li>Photoshop</li>
+        <li>Illustrator</li>
+        <li>Canva</li>
+        <li>CapCut</li>
+        <li>MS Office</li>
+      </ul>
+    </div>
+
+    <div class="interests">
+      <h3><i class="fas fa-star"></i>Interests</h3>
+      <div class="interests-items">
+        <div><i class="fas fa-palette"></i><span>Art</span></div>
+        <div><i class="fas fa-book"></i><span>Books</span></div>
+        <div><i class="fas fa-film"></i><span>Movies</span></div>
+        <div><i class="fas fa-headphones"></i><span>Music</span></div>
+        <div><i class="fas fa-gamepad"></i><span>Games</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
